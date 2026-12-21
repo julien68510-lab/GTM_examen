@@ -5,7 +5,7 @@
    guillemets ci-dessous (exemple : "GTM-ABC1234"), puis enregistrez.
    ===================================================================== */
 
-var GTM_ID = "GTM-MLMDMMRF";
+var GTM_ID = "GTM-KGZB4GNS";
 
 /* ---------------------------------------------------------------------
    Ne modifiez pas la suite : c'est le code officiel de Google Tag Manager.
